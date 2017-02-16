@@ -1,6 +1,6 @@
 Это персональный проект в котором я собираю свои системные настройки и заметки.
 
- - [[Arch.org]]
- - [[systemd.org]]
- - [[docker.org]]
+ - [[file:Arch.org]]
+ - [[file:systemd.org]]
+ - [[file:docker.org]]
 

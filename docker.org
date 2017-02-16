@@ -1,0 +1,23 @@
+* Установка
+
+  Docker можно поставить через pacman: ~pacman -S docker~
+
+  Для его запуска требуется модуль loop при первом запуске
+
+  #+BEGIN_SRC 
+  tee /etc/modules-load.d/loop.conf <<< "loop"
+  modprobe loop 
+  #+END_SRC
+
+  Систему после этого нужно перезапустить
+
+  - Автозапуск докера: ~systemctl enable docker.service~
+  - Статус сервиса: ~systemctl status docker~
+
+* Комманды 
+
+   https://github.com/wsargent/docker-cheat-sheet
+
+* nvidia-docker
+
+  версия докера работающая с видеокартой.
